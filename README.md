@@ -6,6 +6,26 @@ Ask your assistant which domains are about to expire, what they might cost to re
 
 With sample data you’ll see **$153 per year** across seven active names. One name comes up in the next 30 days. The eighth is already past expiry. Real portfolios use standard rates for comparison. Check premium prices and billing terms at your registrar.
 
+## Try one domain without an account
+
+Ask for an estimated price range and two possible audiences for roastclub.com as a fictional example. [Run the sample](https://domains.fun/agents#public) or add the public server to one client.
+
+For Codex, run this in a terminal.
+
+```sh
+codex mcp add domains-fun-public --url https://public.domains.fun/mcp
+```
+
+For Claude Code, run this in a terminal.
+
+```sh
+claude mcp add --transport http --scope user domains-fun-public https://public.domains.fun/mcp
+```
+
+Start a new conversation. The three read-only tools estimate one name, suggest possible audiences and search public listings. A price range does not indicate buyer interest. The public server cannot see your portfolio, contact a buyer or buy a report.
+
+Prefer a terminal? Install the standalone [domains.fun CLI with Homebrew](https://github.com/markeljan/homebrew-tap) on macOS or Linux.
+
 ## Try eight sample domains
 
 ### Codex

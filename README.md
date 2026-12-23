@@ -1,35 +1,46 @@
 # domains.fun
 
-Bring registrations, renewals, price research and incoming offers into one conversation. Find out which names need attention this month, compare estimates with past sales and prepare a private listing for review.
+Which names expire this month? How much of your portfolio’s estimated value comes from three names? What offers are still open? Connect your domain portfolio to an assistant and ask it directly.
 
-## Try it with a sample portfolio
+## Try eight sample domains
 
-In Claude Code, run the following command.
+### Codex
+
+Run these commands in a terminal.
+
+```sh
+codex plugin marketplace add markeljan/domains-fun-plugins
+codex plugin add domains-fun@domains-fun-tools
+```
+
+The portfolio plugin has ten tools for domain research, renewal dates, offer history and private edits. Its server is `https://domains.fun/mcp/portfolio`. [Watch the portfolio walkthrough](https://domains.fun/review/portfolio).
+
+### Claude Code
+
+Enter this command in Claude Code, then open `/mcp` to sign in.
 
 ```text
 /plugin install domains-fun --marketplace markeljan/domains-fun-plugins
 ```
 
-Open `/mcp` and authorize domains.fun. In other clients, use the [connection guide](https://domains.fun/agents) or add `https://domains.fun/mcp` as a remote Streamable HTTP server with OAuth.
+The full connector adds three tools for sales activity, private listing drafts and promotion drafts. Its server is `https://domains.fun/mcp`. [Watch the full walkthrough](https://domains.fun/review).
 
-Choose **Explore a demo workspace** at sign-in, then **View your portfolio**. The demo lasts 24 hours. It contains eight sample domains and one example offer. No email or registrar account is required.
+### Other assistants
 
-Try asking these questions.
+Follow the [connection guide](https://domains.fun/agents) for ChatGPT, Claude, Cursor, Gemini CLI, VS Code and other remote MCP clients. These installation instructions use the standalone GitHub repository or custom MCP connections. Directory availability varies by client.
 
-- Which of my domains expire in the next 30 days?
-- Show the estimate and evidence for orbitly.io. How confident should I be?
-- Do I have any open offers? Leave them untouched.
+## First conversation
 
-## Connect your own portfolio
+Choose **Explore a demo workspace** at sign-in or **Use sample data only** on the consent screen. Start with **View your portfolio**. The sample lasts 24 hours.
 
-Sign in to [domains.fun](https://domains.fun/app). Connect Lemon Domains, add a registrar or paste a list. To import through chat, allow **Import and organize privately** and ask for an import preview. Check the names and expiry dates before confirming. **Prepare sales drafts** is optional. It lets you draft copy and propose promotions for review.
+- Which names expire in the next 30 days? Include registrar and auto-renew status.
+- What is the saved estimate for orbitly.io? How certain is it?
+- Show my pending offers and leave them alone.
 
-The connector cannot publish a listing, email buyers, spend money, accept a bid, make a transfer or change DNS. Estimated values are uncertain. Review each decision yourself.
+For your own account, sign in to [domains.fun](https://domains.fun/app) and connect a registrar, Lemon Domains or a CSV. Enable private edits to save reviewed imports, update estimates and set tags. Revoke access in [Connections](https://domains.fun/app?view=connections).
 
-## Data and permissions
+## Privacy and permissions
 
-The plugin contains two skills and a remote MCP configuration. It runs no local commands. The client sends tool arguments, such as a domain, import list, tag or draft, to domains.fun over HTTPS. Granted access can return domain records, estimates, offer amounts, activity and service names to your client. Portfolio edits and drafts are stored in your workspace. An appraisal may send the queried domain to Google Public DNS.
+Each plugin contains two skills and a remote MCP configuration. Neither plugin runs local code, contacts buyers, publishes, spends, changes DNS, accepts offers or transfers domains. Your client sends tool inputs over HTTPS to domains.fun. Depending on the permissions granted, your client can see domain names, registration dates, estimates, offer amounts, service names and sales activity. Private edits and drafts are stored in the authorized workspace. Price research may send the queried domain to Google Public DNS. Keep secrets, one-time codes and buyer contact details out of chat.
 
-Keep registrar keys, passwords, buyer contact details and one-time codes out of chat. To disconnect an assistant, revoke its access under [Connections](https://domains.fun/app?view=connections).
-
-[Documentation](https://domains.fun/docs) · [Support](https://domains.fun/support) · [Privacy](https://domains.fun/privacy) · [Terms](https://domains.fun/terms)
+[Documentation](https://domains.fun/docs) · [Support](https://domains.fun/support) · [Privacy](https://domains.fun/privacy) · [Terms](https://domains.fun/terms) · [License](LICENSE)

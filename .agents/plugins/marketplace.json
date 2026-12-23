@@ -1,0 +1,20 @@
+{
+  "name": "domains-fun-tools",
+  "interface": {
+    "displayName": "domains.fun"
+  },
+  "plugins": [
+    {
+      "name": "domains-fun",
+      "source": {
+        "source": "local",
+        "path": "./plugins/domains-fun-portfolio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

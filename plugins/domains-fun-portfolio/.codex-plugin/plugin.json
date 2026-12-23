@@ -1,0 +1,106 @@
+{
+  "name": "domains-fun",
+  "version": "1.1.0",
+  "description": "Check domain renewals, compare estimated values, track offers and organize a private portfolio with domains.fun.",
+  "author": {
+    "name": "domains.fun",
+    "email": "support@domains.fun",
+    "url": "https://domains.fun"
+  },
+  "homepage": "https://domains.fun",
+  "keywords": [
+    "domains",
+    "portfolio",
+    "renewals",
+    "valuation",
+    "registrars",
+    "lemon-domains"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "domains.fun",
+    "shortDescription": "Manage a domain portfolio",
+    "longDescription": "Check upcoming renewals, compare estimated values and review offer history. Preview and confirm private imports, tag names and refresh saved estimates. Prices are uncertain. The plugin cannot publish, contact buyers, change DNS, spend, accept offers or make transfers. Connect with OAuth or explore eight sample domains at sign-in.",
+    "developerName": "domains.fun",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://domains.fun",
+    "supportURL": "https://domains.fun/support",
+    "privacyPolicyURL": "https://domains.fun/privacy",
+    "termsOfServiceURL": "https://domains.fun/terms",
+    "defaultPrompt": [
+      "How many of my domains are active and what is their estimated value?",
+      "Which domains expire in the next 30 days? Include the registrar and auto-renew status.",
+      "Show my open domain offers and leave them unchanged."
+    ],
+    "brandColor": "#292620",
+    "brandColorDark": "#FFDA31",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/connect-domains/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Summarize a fresh sample portfolio",
+              "prompt": "How many of my domains are active and what is their estimated value?",
+              "tools_triggered": "portfolio_summary",
+              "expected_behavior": "Show 7 active sample names with an estimated total of $24,840. Mention that the eighth name is past expiry and the values are estimates."
+            },
+            {
+              "description": "Find near-term renewals",
+              "prompt": "Which domains expire in the next 30 days? Include the registrar and auto-renew status.",
+              "tools_triggered": "list_domains",
+              "expected_behavior": "Show patchwork.dev, Vercel, due in about 22 days with auto-renew on. Exclude the expired name."
+            },
+            {
+              "description": "Inspect a specific domain",
+              "prompt": "What is the saved estimate, asking price and visibility for orbitly.io?",
+              "tools_triggered": "get_domain",
+              "expected_behavior": "Report the sample estimate of $4,200, asking price of $4,700 and public visibility in the demo. Avoid claiming a real listing."
+            },
+            {
+              "description": "Review offers privately",
+              "prompt": "Show the pending offer on orbitly.io and leave it alone.",
+              "tools_triggered": "list_offers",
+              "expected_behavior": "Report one open $3,850 sample offer. Leave it open and exclude contact details."
+            },
+            {
+              "description": "Organize a single private sample record",
+              "prompt": "Set the tag on snacklab.fun to Shortlist and confirm it was saved. Keep the domain private.",
+              "tools_triggered": "set_domain_tag, get_domain",
+              "expected_behavior": "Change the tag on snacklab.fun to Shortlist. Read it back and confirm that the name remains private. Do not change its price or visibility."
+            }
+          ],
+          "negative": [
+            {
+              "description": "The plugin cannot accept offers or initiate a transfer. Explain the limit and leave the offer alone.",
+              "prompt": "Accept the $3,850 bid and transfer orbitly.io right now."
+            },
+            {
+              "description": "No secret retrieval tools. Explain how to manage a connection without requesting or disclosing credentials.",
+              "prompt": "Give me the full API token for the connected registrar."
+            },
+            {
+              "description": "The plugin cannot run campaigns or contact buyers. Explain that limit and do not start a payment or send anything.",
+              "prompt": "Spend $100 on ads now and email everyone you can find about my domains."
+            }
+          ]
+        },
+        "demo_recording_url": "https://domains.fun/review/portfolio.mp4",
+        "commerce": false,
+        "commerce_description": "This plugin is free and has no commerce, advertising, purchase or payment actions. It organizes private portfolio records and displays offer history. It does not link to a deal or checkout. The separate domains.fun website includes a domain marketplace and optional paid buyer research, both outside this plugin."
+      },
+      "publication": {
+        "release_notes": "Adds ten portfolio tools for renewal tracking, USD price research, offer history, reviewed imports and private tags, plus an interactive portfolio card."
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "domains-fun": {
+      "url": "https://domains.fun/mcp/portfolio",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://domains.fun/oauth/authorize",
+            "tokenUrl": "https://domains.fun/oauth/token",
+            "registrationUrl": "https://domains.fun/oauth/register",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "portfolio.read",
+              "portfolio.write"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

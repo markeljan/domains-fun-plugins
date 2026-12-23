@@ -1,0 +1,19 @@
+{
+  "name": "domains-fun-tools",
+  "owner": {
+    "name": "domains.fun",
+    "email": "support@domains.fun"
+  },
+  "metadata": {
+    "description": "Portfolio management and sales preparation tools from domains.fun.",
+    "version": "1.0.1"
+  },
+  "plugins": [
+    {
+      "name": "domains-fun",
+      "source": "./plugins/domains-fun",
+      "description": "Review a domain portfolio, estimate prices, track renewals and offers, and prepare private sales drafts with domains.fun.",
+      "category": "productivity"
+    }
+  ]
+}

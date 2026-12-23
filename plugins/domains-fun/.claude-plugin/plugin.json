@@ -1,0 +1,26 @@
+{
+  "name": "domains-fun",
+  "version": "1.0.1",
+  "description": "Review a domain portfolio, estimate prices, track renewals and offers, and prepare private sales drafts with domains.fun.",
+  "author": {
+    "name": "domains.fun",
+    "email": "support@domains.fun",
+    "url": "https://domains.fun"
+  },
+  "homepage": "https://domains.fun",
+  "keywords": [
+    "domains",
+    "portfolio",
+    "renewals",
+    "valuation",
+    "sales",
+    "registrars",
+    "lemon-domains"
+  ],
+  "repository": "https://github.com/markeljan/domains-fun-plugins",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://domains.fun/docs",
+  "supportUrl": "https://domains.fun/support",
+  "privacyPolicyUrl": "https://domains.fun/privacy",
+  "termsOfServiceUrl": "https://domains.fun/terms"
+}

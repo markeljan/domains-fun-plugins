@@ -1,9 +1,6 @@
 {
   "domains-fun": {
     "type": "http",
-    "url": "https://domains.fun/mcp",
-    "oauth": {
-      "clientId": "https://claude.ai/oauth/claude-code-client-metadata"
-    }
+    "url": "https://domains.fun/mcp"
   }
 }

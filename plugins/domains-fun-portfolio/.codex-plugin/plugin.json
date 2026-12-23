@@ -1,6 +1,6 @@
 {
   "name": "domains-fun",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Check domain renewals, compare estimated values, track offers and organize a private portfolio with domains.fun.",
   "author": {
     "name": "domains.fun",
@@ -99,7 +99,7 @@
         "commerce_description": "This plugin is free and has no commerce, advertising, purchase or payment actions. It organizes private portfolio records and displays offer history. It does not link to a deal or checkout. The separate domains.fun website includes a domain marketplace and optional paid buyer research, both outside this plugin."
       },
       "publication": {
-        "release_notes": "Adds ten portfolio tools for renewal tracking, USD price research, offer history, reviewed imports and private tags, plus an interactive portfolio card."
+        "release_notes": "Compare annual renewal estimates, check how many names are priced and filter auto-renew settings. Includes a compact portfolio card and read-only renewal review. Permissions are unchanged."
       }
     }
   }

@@ -16,6 +16,7 @@ Choose **Explore a demo workspace** at sign-in, then **View your portfolio**. Th
 
 Try asking these questions.
 
+- What’s my annual renewal estimate? Include the number of prices that are missing.
 - Which of my domains expire in the next 30 days?
 - Show the estimate and evidence for orbitly.io. How confident should I be?
 - Do I have any open offers? Leave them untouched.

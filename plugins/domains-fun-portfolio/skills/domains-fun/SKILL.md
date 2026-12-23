@@ -14,6 +14,12 @@ The registered domains.fun server uses https://domains.fun/mcp/portfolio. Select
 - Use `get_domain` for a registration’s saved price, expiry, tag or visibility. Use `list_connections` for sync problems. A zone, project alias, saved date or manual record does not prove registration or renewal.
 - Use `list_offers` to report amounts and status. Keep estimates, asking prices and offers distinct. The plugin cannot answer buyers, accept an offer, spend funds, publish, transfer a domain or change DNS.
 
+## Check renewal costs
+
+1. Read `renewalReference` in `portfolio_summary`. Report `annualUSD` with `annualCoverage` out of `active`, and `due30USD` with `due30Coverage` out of `expiring30`. State how many prices and expiry dates are missing. A null amount means unknown.
+2. For the largest costs, use `list_domains` with `filter: "active"` and `sort: "renewal"`. For a deadline, use `filter: "expiring"` and `withinDays`. Check `autoRenew: "off"` and `autoRenew: "unknown"` separately. An unknown setting might still renew.
+3. Label `renewalUSD` with its `renewalBasis`. Sample rates are fictional. Standard Porkbun rates are annual comparisons only. Tell the owner to confirm premium prices, term length, taxes and billing dates with the registrar before deciding. Never treat a missing price as a free renewal.
+
 ## Estimate a price
 
 Use saved values for questions about existing estimates. For new price research, `appraise_domain` may send the requested public domain to Google Public DNS. Use only the requested name. Show the USD range and evidence, highlight uncertainty and distinguish reference renewal costs from the registrar’s actual invoice. Only call `refresh_estimates` for explicitly requested replacements of saved prices.

@@ -1,6 +1,10 @@
 # domains.fun
 
-Which names expire this month? How much of your portfolio’s estimated value comes from three names? What offers are still open? Connect your domain portfolio to an assistant and ask it directly.
+Ask your assistant which domains are about to expire, what they might cost to renew and whether you have offers to review.
+
+> What’s my yearly renewal budget? Flag any missing prices and names with auto-renew off. Don’t change anything.
+
+With sample data you’ll see **$153 per year** across seven active names. One name comes up in the next 30 days. The eighth is already past expiry. Real portfolios use standard rates for comparison. Check premium prices and billing terms at your registrar.
 
 ## Try eight sample domains
 
@@ -33,6 +37,7 @@ Follow the [connection guide](https://domains.fun/agents) for ChatGPT, Claude, C
 
 Choose **Explore a demo workspace** at sign-in or **Use sample data only** on the consent screen. Start with **View your portfolio**. The sample lasts 24 hours.
 
+- Which three domains have the highest annual renewal estimates?
 - Which names expire in the next 30 days? Include registrar and auto-renew status.
 - What is the saved estimate for orbitly.io? How certain is it?
 - Show my pending offers and leave them alone.
@@ -42,5 +47,7 @@ For your own account, sign in to [domains.fun](https://domains.fun/app) and conn
 ## Privacy and permissions
 
 Each plugin contains two skills and a remote MCP configuration. Neither plugin runs local code, contacts buyers, publishes, spends, changes DNS, accepts offers or transfers domains. Your client sends tool inputs over HTTPS to domains.fun. Depending on the permissions granted, your client can see domain names, registration dates, estimates, offer amounts, service names and sales activity. Private edits and drafts are stored in the authorized workspace. Price research may send the queried domain to Google Public DNS. Keep secrets, one-time codes and buyer contact details out of chat.
+
+The `review_renewals` MCP prompt is available on both connectors. [Try the renewal planner](https://domains.fun/domain-renewal-planner) to compare your registrar quotes in your browser.
 
 [Documentation](https://domains.fun/docs) · [Support](https://domains.fun/support) · [Privacy](https://domains.fun/privacy) · [Terms](https://domains.fun/terms) · [License](LICENSE)

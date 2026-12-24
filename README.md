@@ -10,7 +10,9 @@ With sample data you’ll see **$153 per year** across seven active names. One n
 
 **domains.fun Lookup** has two read-only tools for price evidence and hypothetical audiences. It needs no domains.fun account. It cannot access your portfolio or open sale listings. For renewals across your own names, use the [portfolio plugin](#try-eight-sample-domains) instead.
 
-In ChatGPT, [download the Lookup ZIP](https://domains.fun/downloads/domains-fun-openai-research.zip) and keep it zipped. In a workspace that supports personal uploads, choose **Plugins → + → Upload plugin archive** and review its one skill and one remote server. [ChatGPT setup](https://domains.fun/chatgpt-domain-plugin#lookup).
+On **ChatGPT web**, open [Plugins](https://chatgpt.com/plugins) and choose **Add (+) → Add custom MCP server**. Name it domains.fun Lookup. Paste `https://public.domains.fun/mcp/research` and select **No authentication**. Review the server and notice, choose **Create as a plugin**, then **Connect** and **Try in chat**.
+
+For the **desktop skill**, [download the Lookup ZIP](https://domains.fun/downloads/domains-fun-openai-research.zip) and keep it zipped. Where personal uploads are available, choose **Plugins → Add (+) → Upload plugin archive** on the web, review its one skill and one remote server, then open the plugin on desktop. [ChatGPT setup](https://domains.fun/chatgpt-domain-plugin#lookup).
 
 In Codex, add the marketplace once and choose the Lookup plugin. If you already added the marketplace, replace the first command with `codex plugin marketplace upgrade domains-fun-tools`.
 
@@ -128,14 +130,24 @@ A successful response includes `estimate.low` and `estimate.high` in USD. `ideas
 
 ## Try eight sample domains
 
+### ChatGPT web
+
+1. In [Plugins](https://chatgpt.com/plugins), choose **Add (+) → Add custom MCP server**. Name it domains.fun Portfolio. Use `https://domains.fun/mcp/portfolio` with **OAuth**.
+2. Review the domain and notice. Choose **Create as a plugin**, then continue. Sign in or select **Explore a demo workspace**. If already signed in, select **Use sample data only**. Start with **View your portfolio** and leave private edits off.
+3. Open the plugin, choose **Try in chat** and ask the sample question above. The demo lasts 24 hours. When you want to switch accounts, disconnect the demo and reconnect. [Review connections](https://domains.fun/app?view=connections).
+
+Custom connections depend on your workspace. For the two skills on desktop, [download the portfolio ZIP](https://domains.fun/downloads/domains-fun-openai.zip) and keep it zipped. Open **Plugins → Add (+) → Upload plugin archive** on the web, review the two skills and OAuth server and open the plugin in the desktop app. A personal ZIP can appear as desktop only. [Full instructions](https://domains.fun/chatgpt-domain-plugin).
+
 ### Codex
 
-Run these commands in a terminal.
+Run these commands in a terminal. If you already added the marketplace for Lookup, replace the first line with `codex plugin marketplace upgrade domains-fun-tools`.
 
 ```sh
 codex plugin marketplace add markeljan/domains-fun-plugins
 codex plugin add domains-fun@domains-fun-tools
 ```
+
+Check the installed versions with `codex plugin list --marketplace domains-fun-tools`. Start a fresh session and sign in through `/mcp`.
 
 The portfolio plugin has ten tools for domain research, renewal dates, offer history and private edits. Its server is `https://domains.fun/mcp/portfolio`. [Watch the portfolio walkthrough](https://domains.fun/review/portfolio).
 

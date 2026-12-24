@@ -27,6 +27,22 @@ codex plugin add domains-fun-lookup@domains-fun-tools
 
 Review the [skill](plugins/domains-fun-lookup/skills/domain-evidence/SKILL.md) and [server](plugins/domains-fun-lookup/.mcp.json). Lookup sends the selected name to `https://public.domains.fun/mcp/research` without credentials. Avoid confidential names. A price estimate can differ from a real offer. [Codex setup](https://domains.fun/codex-domain-plugin#lookup).
 
+## Compare offers after marketplace fees
+
+A $2,200 offer can leave you $120 more than a $2,500 offer. [Try the example](https://domains.fun/domain-sale-commission-calculator#offers) or ask your assistant.
+
+> Use $domain-offer-check on two fictional USD offers. A is $2,500 at 30% commission and B is $2,200 at 15%. Both have zero minimum fee, no other costs and no price limits. What would I keep? How much would A need to match B to the cent?
+
+The example leaves $1,750 from A and $1,870 from B. A would need $2,671.43 to match. Check the real terms before comparing actual offers. Close each lead through the platform where it originated.
+
+The [standalone skill](skills/domain-offer-check/SKILL.md) uses figures you provide in chat. No login or network calls are required by the skill. Leave names and buyer details out. For private numbers, use the [calculator](https://domains.fun/domain-sale-commission-calculator#offers) in your browser. The skill has no access to your portfolio or offers.
+
+```sh
+npx --ignore-scripts skills@1.12.2 add markeljan/domains-fun-plugins --skill domain-offer-check --agent codex
+```
+
+[Download the one-file ZIP](https://github.com/markeljan/domains-fun-plugins/releases/latest/download/domain-offer-check.zip) for assistants that support skill uploads. [Compare 993 reported sales by extension](https://domains.fun/domain-sales-report) or [find potential buyers](https://domains.fun/buyers).
+
 ## Free domain research skill
 
 > Use domain-research on roastclub.com as a fictional example. Explain the price range, show two similar sales if available and suggest two audiences.

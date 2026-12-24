@@ -1,0 +1,4 @@
+interface:
+  display_name: "Domain Offer Check"
+  short_description: "Compare two offers after commission and costs"
+  default_prompt: "Use $domain-offer-check with these fictional USD offers. A is $2,500 at 30 percent. B is $2,200 at 15 percent. Neither has a minimum fee, fixed cost or price limit. Compare the net amounts and find the matching price."

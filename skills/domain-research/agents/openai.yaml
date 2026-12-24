@@ -1,0 +1,4 @@
+interface:
+  display_name: "Domain Research"
+  short_description: "Estimate a domain and identify possible buyers"
+  default_prompt: "Use $domain-research to estimate roastclub.com as a fictional example. Explain the evidence and suggest two audiences."

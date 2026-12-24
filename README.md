@@ -6,9 +6,27 @@ Ask your assistant which domains are about to expire, what they might cost to re
 
 With sample data you’ll see **$153 per year** across seven active names. One name comes up in the next 30 days. The eighth is already past expiry. Real portfolios use standard rates for comparison. Check premium prices and billing terms at your registrar.
 
-## Try one domain without an account
+## Free domain research skill
 
-Ask for an estimated price range and two possible audiences for roastclub.com as a fictional example. [Run the sample](https://domains.fun/agents#public) or add the public server to one client.
+> Use domain-research on roastclub.com as a fictional example. Explain the price range, show two similar sales if available and suggest two audiences.
+
+[Run a sample](https://domains.fun/agents#public) · [Read the skill](skills/domain-research/SKILL.md) · [Download the ZIP](https://domains.fun/downloads/domain-research.zip)
+
+The skill sends one public name to domains.fun through public MCP or an HTTPS request when your assistant has those tools. It needs no account. It cannot contact buyers or change your portfolio. With no network access, it offers a link to the web tool.
+
+In a project using Node.js 22.20 or later, choose your assistant when prompted. Add `--list` to preview the choices. Set `DISABLE_TELEMETRY=1` in your environment to opt out of Skills CLI telemetry.
+
+```sh
+npx --ignore-scripts skills@1.12.2 add markeljan/domains-fun-plugins --skill domain-research
+```
+
+In Claude, download the ZIP and use **Customize → Skills → Upload a skill** where available. [Setup and other clients](https://domains.fun/agents#skills).
+
+To compare a portfolio, [find buyer ideas in your browser](https://domains.fun/bulk-domain-buyer-finder). Your list stays on your device. Choose a single name before opening a company search.
+
+## Connect the public MCP server
+
+Add the server to one client to get the estimate, audience ideas and public listings as tools.
 
 For Codex, run this in a terminal.
 

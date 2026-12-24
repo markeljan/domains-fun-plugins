@@ -14,7 +14,9 @@ On **ChatGPT web**, open [Plugins](https://chatgpt.com/plugins) and choose **Add
 
 For the **desktop skill**, [download the Lookup ZIP](https://domains.fun/downloads/domains-fun-openai-research.zip) and keep it zipped. Where personal uploads are available, choose **Plugins → Add (+) → Upload plugin archive** on the web, review its one skill and one remote server, then open the plugin on desktop. [ChatGPT setup](https://domains.fun/chatgpt-domain-plugin#lookup).
 
-In Codex, add the marketplace once and choose the Lookup plugin. If you already added the marketplace, replace the first command with `codex plugin marketplace upgrade domains-fun-tools`.
+In the Codex desktop interface, open **Plugins → Add plugin marketplace**. Paste `markeljan/domains-fun-plugins` into Source, use `main` for the Git ref and leave Sparse paths empty. Choose **domains.fun Lookup** for two public tools and one skill. If you already imported the matching personal ZIP, keep one copy on desktop.
+
+For the Codex CLI, add the marketplace once and choose the Lookup plugin. If you already added the marketplace, replace the first command with `codex plugin marketplace upgrade domains-fun-tools`.
 
 ```sh
 codex plugin marketplace add markeljan/domains-fun-plugins
@@ -154,7 +156,17 @@ Custom connections depend on your workspace. For the two skills on desktop, [dow
 
 ### Codex
 
-Run these commands in a terminal. If you already added the marketplace for Lookup, replace the first line with `codex plugin marketplace upgrade domains-fun-tools`.
+**Desktop app** · Open Plugins and choose **Add plugin marketplace**. Use these values once for both plugins.
+
+| Field | Value |
+| --- | --- |
+| Source | `markeljan/domains-fun-plugins` |
+| Git ref | `main` |
+| Sparse paths | Leave empty |
+
+Select the **domains.fun** source. Install **domains.fun** for your portfolio or **domains.fun Lookup** for public research. Choose just one source per desktop plugin. A web chat uses the [separate ChatGPT web connection](https://domains.fun/chatgpt-domain-plugin). If the source is missing, reopen the desktop app or use the CLI.
+
+**Terminal** · Run these two commands. If you already added the marketplace for Lookup, replace the first line with `codex plugin marketplace upgrade domains-fun-tools`.
 
 ```sh
 codex plugin marketplace add markeljan/domains-fun-plugins
@@ -162,6 +174,8 @@ codex plugin add domains-fun@domains-fun-tools
 ```
 
 Check the installed versions with `codex plugin list --marketplace domains-fun-tools`. Start a fresh session and sign in through `/mcp`.
+
+**First check** · Open [Connections](https://domains.fun/app?view=connections). Confirm your assistant, permissions and whether it has sample access. Copy the read-only check and paste it into the assistant. This requests counts and renewal totals. The underlying tool may also share top names and upcoming renewals with your assistant.
 
 The portfolio plugin has ten tools for domain research, renewal dates, offer history and private edits. Its server is `https://domains.fun/mcp/portfolio`. [Watch the portfolio walkthrough](https://domains.fun/review/portfolio).
 

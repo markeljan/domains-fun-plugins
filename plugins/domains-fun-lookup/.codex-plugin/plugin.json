@@ -1,0 +1,43 @@
+{
+  "name": "domains-fun-lookup",
+  "version": "1.0.0",
+  "description": "Estimate the resale range of one domain, check comparable sales and explore possible audiences.",
+  "author": {
+    "name": "domains.fun",
+    "email": "support@domains.fun",
+    "url": "https://domains.fun"
+  },
+  "homepage": "https://domains.fun/methodology",
+  "keywords": [
+    "domains",
+    "appraisal",
+    "research",
+    "renewals",
+    "comparable-sales"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "domains.fun Lookup",
+    "shortDescription": "Research a domain name",
+    "longDescription": "Estimate a USD price range for one public domain. Review available comparable sales, a standard renewal reference and possible audiences. No sign-in or portfolio access. The research is indicative and cannot establish availability or buyer interest.",
+    "developerName": "domains.fun",
+    "category": "Productivity",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://domains.fun/methodology",
+    "supportURL": "https://domains.fun/support",
+    "privacyPolicyURL": "https://domains.fun/privacy",
+    "termsOfServiceURL": "https://domains.fun/terms",
+    "defaultPrompt": [
+      "Estimate roastclub.com as a fictional example and explain the evidence.",
+      "Suggest two possible audiences for the example name roastclub.com.",
+      "Check the standard renewal reference for example.org and explain its limits."
+    ],
+    "brandColor": "#254437",
+    "brandColorDark": "#AFF0CD",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+  }
+}

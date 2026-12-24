@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "domains-fun-lookup": {
+      "url": "https://public.domains.fun/mcp/research",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "none"
+          }
+        }
+      }
+    }
+  }
+}

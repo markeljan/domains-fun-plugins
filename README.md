@@ -6,6 +6,23 @@ Ask your assistant which domains are about to expire, what they might cost to re
 
 With sample data you’ll see **$153 per year** across seven active names. One name comes up in the next 30 days. The eighth is already past expiry. Real portfolios use standard rates for comparison. Check premium prices and billing terms at your registrar.
 
+## Research one name with ChatGPT or Codex
+
+**domains.fun Lookup** has two read-only tools for price evidence and hypothetical audiences. It needs no domains.fun account. It cannot access your portfolio or open sale listings. For renewals across your own names, use the [portfolio plugin](#try-eight-sample-domains) instead.
+
+In ChatGPT, [download the Lookup ZIP](https://domains.fun/downloads/domains-fun-openai-research.zip) and keep it zipped. In a workspace that supports personal uploads, choose **Plugins → + → Upload plugin archive** and review its one skill and one remote server. [ChatGPT setup](https://domains.fun/chatgpt-domain-plugin#lookup).
+
+In Codex, add the marketplace once and choose the Lookup plugin. If you already added the marketplace, replace the first command with `codex plugin marketplace upgrade domains-fun-tools`.
+
+```sh
+codex plugin marketplace add markeljan/domains-fun-plugins
+codex plugin add domains-fun-lookup@domains-fun-tools
+```
+
+> Use domains.fun Lookup on roastclub.com as a fictional example. Explain the estimated range, cite a similar sale if available and suggest two possible audiences. Do not contact anyone.
+
+Review the [skill](plugins/domains-fun-lookup/skills/domain-evidence/SKILL.md) and [server](plugins/domains-fun-lookup/.mcp.json). Lookup sends the selected name to `https://public.domains.fun/mcp/research` without credentials. Avoid confidential names. A price estimate can differ from a real offer. [Codex setup](https://domains.fun/codex-domain-plugin#lookup).
+
 ## Free domain research skill
 
 > Use domain-research on roastclub.com as a fictional example. Explain the price range, show two similar sales if available and suggest two audiences.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Domain Renewal Audit"
+  short_description: "Plan domain renewals using counts alone"
+  default_prompt: "Use $domain-renewal-audit with these fictional counts. Of 12 domains, 3 expire in 30 days. One has auto-renew off, one on and one unknown. Two lack expiry dates. Give me a short checklist without looking up names."

@@ -65,6 +65,18 @@ Prefer a terminal? Install the standalone [domains.fun CLI with Homebrew](https:
 
 ## Check renewals offline
 
+For a quick review in ChatGPT or Claude, open the [browser combiner](https://domains.fun/domain-portfolio-import), select your rows and choose **AI renewal brief**. Review the prompt before sharing it. Only counts, the reference date and instructions appear. Keep your raw files and domain names private.
+
+Use [the renewal skill](skills/domain-renewal-audit/SKILL.md) with the copied counts. It runs independently of the two plugins. [Download the one-file skill ZIP](https://domains.fun/downloads/domain-renewal-audit.zip) for a client that accepts skill uploads or install it for Codex in a project.
+
+```sh
+npx --ignore-scripts skills@1.12.2 add https://domains.fun --skill domain-renewal-audit --agent codex
+```
+
+Start a new task and try this example.
+
+> Use $domain-renewal-audit with fictional counts. Three of twelve domains are due within 30 days. One has auto-renew on, one off and one unknown. Two of the twelve have no expiry date. Give me a short checklist without looking up names.
+
 After installing the CLI, pipe in a registrar export or try a sample.
 
 ```sh
@@ -73,6 +85,8 @@ domains-fun audit < names.csv
 ```
 
 The audit works without an account or an internet connection. It prints counts by expiry window, registrar and auto-renew status. Add `--rates` to download one price table for a local cost estimate. Use the [browser combiner](https://domains.fun/domain-portfolio-import) to resolve duplicate records or create a renewal calendar.
+
+For Vercel, run `domains-fun vercel --csv | domains-fun audit` with the signed-in Vercel CLI and domains.fun CLI 1.2 or later. The first command reads your current Vercel team. The second prints counts locally. [Review Vercel purchases in the browser](https://domains.fun/vercel-domain-export) if you prefer.
 
 For a single name, `domains-fun plan example.com` sends the name to the [public research API](https://domains.fun/developers#plan). It returns an estimate and buyer ideas without contacting anyone.
 

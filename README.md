@@ -44,6 +44,71 @@ Start a new conversation. The three read-only tools estimate one name, suggest p
 
 Prefer a terminal? Install the standalone [domains.fun CLI with Homebrew](https://github.com/markeljan/homebrew-tap) on macOS or Linux.
 
+## Check renewals offline
+
+After installing the CLI, pipe in a registrar export or try a sample.
+
+```sh
+printf '%s\n' 'Domain,Expiry,AutoRenew' 'example.com,2031-12-01,Off' | domains-fun audit
+domains-fun audit < names.csv
+```
+
+The audit works without an account or an internet connection. It prints counts by expiry window, registrar and auto-renew status. Add `--rates` to download one price table for a local cost estimate. Use the [browser combiner](https://domains.fun/domain-portfolio-import) to resolve duplicate records or create a renewal calendar.
+
+For a single name, `domains-fun plan example.com` sends the name to the [public research API](https://domains.fun/developers#plan). It returns an estimate and buyer ideas without contacting anyone.
+
+## Try the public plan API
+
+The same request works from [the interactive guide](https://domains.fun/developers#plan), the CLI and the examples below. This sends one sample name to domains.fun. It returns a model estimate, possible uses, buyer audiences and two optional review links. It does not publish a listing, contact anyone or spend report credits.
+
+<details>
+<summary>curl</summary>
+
+```sh
+curl --fail-with-body --silent --show-error \
+  --json '{"domain":"roastclub.com"}' \
+  https://domains.fun/api/v1/plan
+```
+
+</details>
+
+<details>
+<summary>Node.js 22 or later, saved as plan.mjs</summary>
+
+```js
+const response = await fetch("https://domains.fun/api/v1/plan", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({ domain: "roastclub.com" }),
+  signal: AbortSignal.timeout(15000)
+})
+if (!response.ok) throw new Error("HTTP " + response.status)
+const result = await response.json()
+console.log(JSON.stringify(result, null, 2))
+```
+
+</details>
+
+<details>
+<summary>Python 3 with the standard library</summary>
+
+```python
+import json
+from urllib.request import Request, urlopen
+
+request = Request(
+    "https://domains.fun/api/v1/plan",
+    data=json.dumps({"domain": "roastclub.com"}).encode(),
+    headers={"Content-Type": "application/json"},
+)
+with urlopen(request, timeout=15) as response:
+    print(json.dumps(json.load(response), indent=2))
+```
+
+</details>
+
+A successful response includes `estimate.low` and `estimate.high` in USD. `ideas[].label` and `ideas[].use` are suggestions. The service makes no assumption about buyer interest. For an HTTP 429, wait for the interval in `Retry-After`. See the [OpenAPI description](https://domains.fun/openapi.json) for the rest of the response.
+
 ## Try eight sample domains
 
 ### Codex

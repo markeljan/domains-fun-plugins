@@ -6,6 +6,28 @@ Ask your assistant which domains are about to expire, what they might cost to re
 
 With sample data you’ll see **$153 per year** across seven active names. One name comes up in the next 30 days. The eighth is already past expiry. Real portfolios use standard rates for comparison. Check premium prices and billing terms at your registrar.
 
+## Pinned Codex install
+
+For a new Codex profile, add the marketplace at [this reviewed commit](https://github.com/markeljan/domains-fun-plugins/tree/59b827f18571f5f0a799c64cb9f0e50d743ce234). The command pins the plugin files. The hosted tools continue to receive updates.
+
+```sh
+codex plugin marketplace add markeljan/domains-fun-plugins@59b827f18571f5f0a799c64cb9f0e50d743ce234
+```
+
+Choose the plugin you want. **Lookup 1.0.1** can research a public name without signing in.
+
+```sh
+codex plugin add domains-fun-lookup@domains-fun-tools
+```
+
+**Portfolio 1.2.1** uses a separate sign-in for your own portfolio or the eight sample domains. You choose what to share.
+
+```sh
+codex plugin add domains-fun@domains-fun-tools
+```
+
+Run `codex plugin list` to check which plugins are enabled. If you already have this marketplace, check its source before changing it. Use the following setup instead for a new installation that tracks the main branch.
+
 ## Research one name with ChatGPT or Codex
 
 **domains.fun Lookup** has two read-only tools for price evidence and hypothetical audiences. It needs no domains.fun account. It cannot access your portfolio or open sale listings. For renewals across your own names, use the [portfolio plugin](#try-eight-sample-domains) instead.

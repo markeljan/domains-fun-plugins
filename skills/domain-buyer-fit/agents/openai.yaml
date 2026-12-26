@@ -1,0 +1,4 @@
+interface:
+  display_name: "Domain Buyer Fit"
+  short_description: "Check a buyer’s use for a domain before pitching"
+  default_prompt: "Use $domain-buyer-fit to compare these companies for my domain using only the public facts I provide."

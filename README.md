@@ -49,6 +49,22 @@ codex plugin add domains-fun-lookup@domains-fun-tools
 
 Review the [skill](plugins/domains-fun-lookup/skills/domain-evidence/SKILL.md) and [server](plugins/domains-fun-lookup/.mcp.json). Lookup sends the selected name to `https://public.domains.fun/mcp/research` without credentials. Avoid confidential names. A price estimate can differ from a real offer. [Codex setup](https://domains.fun/codex-domain-plugin#lookup).
 
+## Is this company a fit for my domain?
+
+Two coffee roasters offer a coffee club. One spells out a long signup URL on a podcast. The other already has a clear four-letter shortcut. Which would you approach?
+
+[Domain Buyer Fit](skills/domain-buyer-fit/SKILL.md) gives each company a **Consider**, **Check** or **Pass** from public facts you paste into chat. It looks for a reason to use the domain and a reason the current setup might already work. It makes no network requests and sends no messages. Use anonymous labels and leave private details out.
+
+```sh
+npx --ignore-scripts skills@1.12.2 add markeljan/domains-fun-plugins --skill domain-buyer-fit --agent codex
+```
+
+> Use $domain-buyer-fit for fictional roastclub.example. A's current weekly podcast ad spells out a long subscription URL. B announced a monthly club three years ago. C already reads a short, clear link on air. Who should I consider and what could make the purchase unnecessary?
+
+A has a specific use, though a shorter path on its own domain might work. Check whether B's club is still active. Skip C. Nobody has expressed buying interest.
+
+Need a shortlist? [Find companies for a domain](https://domains.fun/buyers) and review the current public facts for each candidate.
+
 ## Compare offers after marketplace fees
 
 A $2,200 offer can leave you $120 more than a $2,500 offer. [Try the example](https://domains.fun/domain-sale-commission-calculator#offers) or ask your assistant.

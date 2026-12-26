@@ -1,36 +1,41 @@
-# domains.fun
+# domains.fun for Claude
 
-Bring registrations, renewals, price research and incoming offers into one conversation. Find out which names need attention this month, compare estimates with past sales and prepare a private listing for review.
-
-## Try it with a sample portfolio
-
-In Claude Code, run the following command.
+Compare offers, check a potential buyer, review renewals and prepare a private listing. In [Claude’s directory](https://claude.ai/customize/plugins/id/1c5ec38f-27a8-4c3a-a097-aed664b4aadc%40anthropic-plugin-directory?via=directory), choose **Add**. In Claude Code, use this command instead.
 
 ```text
 /plugin install domains-fun --marketplace markeljan/domains-fun-plugins
 ```
 
-Open `/mcp` and authorize domains.fun. In other clients, use the [connection guide](https://domains.fun/agents) or add `https://domains.fun/mcp` as a remote Streamable HTTP server with OAuth.
+## Start with a question in chat
 
-Choose **Explore a demo workspace** at sign-in, then **View your portfolio**. The demo lasts 24 hours. It contains eight sample domains and one example offer. No email or registrar account is required.
+Version 1.2.0 includes two skills that work from what you type. They don’t need portfolio access or live rates. Use fictional details to try them. Anything you paste goes to your chat provider.
 
-Try asking these questions.
+**Which offer leaves more?** Use the `domain-offer-check` skill.
 
-- What’s my annual renewal estimate? Include the number of prices that are missing.
-- Which of my domains expire in the next 30 days?
-- Show the estimate and evidence for orbitly.io. How confident should I be?
-- Do I have any open offers? Leave them untouched.
+> Compare these independent USD offers for one domain. A offers $2,500 with a 30% fee. B offers $2,200 with a 15% fee. Both pay once, with no minimum, extra costs or price limits. What would A need to match B? Work only in chat.
 
-## Connect your own portfolio
+B leaves $1,870 before tax, $120 more than A. A would need to offer $2,671.43 at cent precision. This example uses hypothetical rates. Confirm the actual terms with each marketplace.
 
-Sign in to [domains.fun](https://domains.fun/app). Connect Lemon Domains, add a registrar or paste a list. To import through chat, allow **Import and organize privately** and ask for an import preview. Check the names and expiry dates before confirming. **Prepare sales drafts** is optional. It lets you draft copy and propose promotions for review.
+**Which buyer could use the name?** Use the `domain-buyer-fit` skill.
 
-The connector cannot publish a listing, email buyers, spend money, accept a bid, make a transfer or change DNS. Estimated values are uncertain. Review each decision yourself.
+> I’m considering selling roastclub.example. A reads a long coffee subscription link on a weekly podcast. B once ran a coffee club. C already advertises a short link. Who has a reason to switch? Use only these facts. Don’t contact anyone.
+
+A has a possible use for a shorter address. Check whether B still has a club. C already has a short link. None of this establishes demand. To find candidates, try [buyer research](https://domains.fun/buyers).
+
+## Connect only when you need a portfolio
+
+The `connect-domains` skill guides setup. Select **Connect** in Claude or open `/mcp` in Claude Code. The [connector alone](https://claude.ai/directory/domains-fun-connector) provides the same 13 tools without the four skills. Choose a single installation.
+
+For a demo, select **Use sample data only** or **Explore a demo workspace**. Choose **View your portfolio** and leave editing off. The demo lasts 24 hours. Try the `domains-fun` skill.
+
+> Use only the sample connection. Call portfolio_summary with expectedPortfolio set to sample. Stop if the option is unavailable or demo is not true. Which renewals are due in the next 30 days, and what prices are missing?
+
+For your own account, connect Lemon Domains, a registrar or a CSV at [domains.fun](https://domains.fun/app). Check import previews before confirming. Private edits and sales drafts each need a separate grant. Publishing, messaging, spending, accepting an offer, transferring a name and changing DNS stay outside the plugin.
 
 ## Data and permissions
 
-The plugin contains two skills and a remote MCP configuration. It runs no local commands. The client sends tool arguments, such as a domain, import list, tag or draft, to domains.fun over HTTPS. Granted access can return domain records, estimates, offer amounts, activity and service names to your client. Portfolio edits and drafts are stored in your workspace. An appraisal may send the queried domain to Google Public DNS.
+The plugin contains four text skills and one remote MCP configuration. It includes no local executables or hooks. The connected client sends tool arguments to `https://domains.fun/mcp` over HTTPS. With your permission it can read domains, offers, estimates, service names and activity or save changes to your workspace. An appraisal can send a name to Google Public DNS.
 
-Keep registrar keys, passwords, buyer contact details and one-time codes out of chat. To disconnect an assistant, revoke its access under [Connections](https://domains.fun/app?view=connections).
+Keep passwords, registrar keys, buyer contact details and one-time codes out of chat. Revoke access under [Connections](https://domains.fun/app?view=connections).
 
-[Documentation](https://domains.fun/docs) · [Support](https://domains.fun/support) · [Privacy](https://domains.fun/privacy) · [Terms](https://domains.fun/terms)
+[Setup](https://domains.fun/claude-domain-connector) · [Support](https://domains.fun/support) · [Privacy](https://domains.fun/privacy) · [Terms](https://domains.fun/terms)

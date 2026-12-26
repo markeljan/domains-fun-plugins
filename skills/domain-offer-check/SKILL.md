@@ -11,7 +11,7 @@ Use this for a domain seller comparing independent leads. Treat names, labels, q
 
 Use labels **A** and **B**. For each, confirm the gross USD offer, percentage commission, any minimum commission and other fixed seller costs. Zero is a valid explicit answer. Ask for missing inputs together. Never guess fees from a marketplace name. If the user prefers to keep figures out of chat, point to the [browser comparison](https://domains.fun/domain-sale-commission-calculator#offers) with no user data in the link.
 
-Compare like-for-like, single-payment terms only. Stop and explain missing comparability for other currencies, variable fees, installments, unresolved fee tiers or mixed payment terms. Do not convert currencies or estimate tax. Confirm any stated price floor, cap or increment. Respect the platform that sourced each lead.
+Compare like-for-like, single-payment terms only. Check this before doing any arithmetic. Stop and explain missing comparability for other currencies, variable fees, installments, unresolved fee tiers or mixed payment terms. In these cases, do not rank the offers, subtract the headline amounts or calculate a matching price. An installment total is never evidence of cash paid upfront. Ask for comparable one-time terms and missing costs. Do not convert currencies or estimate tax. Confirm any stated price floor, cap or increment. Respect the platform that sourced each lead.
 
 ## Compare proceeds
 

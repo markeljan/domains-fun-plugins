@@ -235,13 +235,15 @@ The portfolio plugin has ten tools for domain research, renewal dates, offer his
 
 ### Claude Code
 
-Enter this command in Claude Code, then open `/mcp` to sign in.
+The [Claude plugin](https://claude.ai/customize/plugins/id/1c5ec38f-27a8-4c3a-a097-aed664b4aadc%40anthropic-plugin-directory?via=directory) includes guided setup and portfolio management. In Claude Code, install the release in this repository.
 
 ```text
 /plugin install domains-fun --marketplace markeljan/domains-fun-plugins
 ```
 
-The full connector adds three tools for sales activity, private listing drafts and promotion drafts. Its server is `https://domains.fun/mcp`. [Watch the full walkthrough](https://domains.fun/review).
+In version 1.2.0, try [these two examples](plugins/domains-fun/README.md) before connecting an account. Use `domain-offer-check` to compare net proceeds or `domain-buyer-fit` to weigh a buyer’s use case from the facts you supply. Both work in chat. Your chat provider receives what you type.
+
+Open `/mcp` to connect a portfolio. The full connector adds three tools for sales activity, private listing drafts and promotion drafts. Its server is `https://domains.fun/mcp`. [Watch the full walkthrough](https://domains.fun/review).
 
 ### Other assistants
 
@@ -260,7 +262,7 @@ For your own account, sign in to [domains.fun](https://domains.fun/app) and conn
 
 ## Privacy and permissions
 
-Each plugin contains two skills and a remote MCP configuration. Neither plugin runs local code, contacts buyers, publishes, spends, changes DNS, accepts offers or transfers domains. Your client sends tool inputs over HTTPS to domains.fun. Depending on the permissions granted, your client can see domain names, registration dates, estimates, offer amounts, service names and sales activity. Private edits and drafts are stored in the authorized workspace. Price research may send the queried domain to Google Public DNS. Keep secrets, one-time codes and buyer contact details out of chat.
+The Claude package has four skills. The Codex portfolio package has two, and Lookup has one. Each ships with one remote MCP configuration. No plugin runs local code, contacts buyers, publishes, spends, changes DNS, accepts offers or transfers domains. Your client sends tool inputs over HTTPS to domains.fun. Depending on the permissions granted, your client can see domain names, registration dates, estimates, offer amounts, service names and sales activity. Private edits and drafts are stored in the authorized workspace. Price research may send the queried domain to Google Public DNS. Keep secrets, one-time codes and buyer contact details out of chat.
 
 The `review_renewals` MCP prompt is available on both connectors. [Try the renewal planner](https://domains.fun/domain-renewal-planner) to compare your registrar quotes in your browser.
 

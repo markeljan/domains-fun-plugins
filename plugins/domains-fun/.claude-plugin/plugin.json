@@ -1,7 +1,7 @@
 {
   "name": "domains-fun",
-  "version": "1.1.0",
-  "description": "Review a domain portfolio, estimate prices, track renewals and offers, and prepare private sales drafts with domains.fun.",
+  "version": "1.2.0",
+  "description": "Compare domain offers and assess potential buyers in chat. Connect domains.fun to check estimates, track renewals and prepare private sales drafts.",
   "author": {
     "name": "domains.fun",
     "email": "support@domains.fun",

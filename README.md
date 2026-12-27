@@ -95,7 +95,9 @@ In a project using Node.js 22.20 or later, choose your assistant when prompted. 
 npx --ignore-scripts skills@1.12.2 add markeljan/domains-fun-plugins --skill domain-research
 ```
 
-In Claude, download the ZIP and use **Customize → Skills → Upload a skill** where available. [Setup and other clients](https://domains.fun/agents#skills).
+Review the skill before uploading it. In [Claude Plugins](https://claude.ai/plugins), use **Add → Upload plugin** and select the ZIP. With the older sidebar, open **Customize → Skills → + → Create skill → Upload a skill**.
+
+In a supported ChatGPT workspace, open [Plugins](https://chatgpt.com/plugins) and choose **Skills → Add → Upload from your computer**. Workspace settings can limit uploads. [See the example and setup instructions](https://domains.fun/agents#skills).
 
 To compare a portfolio, [find buyer ideas in your browser](https://domains.fun/bulk-domain-buyer-finder). Your list stays on your device. Choose a single name before opening a company search.
 

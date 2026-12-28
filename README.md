@@ -6,6 +6,14 @@ Ask your assistant which domains are about to expire, what they might cost to re
 
 With sample data you’ll see **$153 per year** across seven active names. One name comes up in the next 30 days. The eighth is already past expiry. Real portfolios use standard rates for comparison. Check premium prices and billing terms at your registrar.
 
+## Try it first
+
+- **See a domain estimate.** Open the [ChatGPT](https://domains.fun/chatgpt-domain-plugin#lookup) or [Codex](https://domains.fun/codex-domain-plugin#lookup) guide and choose **Run sample**. The example estimates a price range for one public name and shows a possible use. No account or install needed.
+- **Check renewals.** Choose [ChatGPT](https://domains.fun/chatgpt-domain-plugin#check), [Codex](https://domains.fun/codex-domain-plugin#check) or [Claude](https://domains.fun/claude-domain-connector#check). Connect with **Use sample data only**, then copy the check or open a desktop draft. Review it before sending. The sample returns **$15 due in 30 days** without listing individual names.
+- **Review an offer.** [Compare two sample offers after fees](https://domains.fun/domain-sale-commission-calculator#offers) or [install the standalone skill](#compare-offers-after-marketplace-fees). Both leave the decision to you.
+
+Setting up a team? [Import a single plugin in ChatGPT](#chatgpt-workspace-admins).
+
 ## Pinned Codex install
 
 For a new Codex profile, add the marketplace at [this reviewed commit](https://github.com/markeljan/domains-fun-plugins/tree/59b827f18571f5f0a799c64cb9f0e50d743ce234). The command pins the plugin files. The hosted tools continue to receive updates.

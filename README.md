@@ -210,6 +210,21 @@ A successful response includes `estimate.low` and `estimate.high` in USD. `ideas
 
 Custom connections depend on your workspace. For the two skills on desktop, [download the portfolio ZIP](https://domains.fun/downloads/domains-fun-openai.zip) and keep it zipped. Open **Plugins → Add (+) → Upload plugin archive** on the web, review the two skills and OAuth server and open the plugin in the desktop app. A personal ZIP can appear as desktop only. [Full instructions](https://domains.fun/chatgpt-domain-plugin).
 
+### ChatGPT workspace admins
+
+Pick a single plugin for your team. Each folder has its own marketplace so you can start with public research and decide separately about portfolio access.
+
+| Path | Plugin | Access |
+| --- | --- | --- |
+| `teams/lookup` | domains.fun Lookup | Two public research tools. No sign-in. |
+| `teams/portfolio` | domains.fun | Each member signs in with OAuth. Review the requested permissions. Private edits are optional. |
+
+1. In **Admin → Plugins → Add → Import marketplace**, enter `https://github.com/markeljan/domains-fun-plugins` as the source and one path from the table. Leave out the filename.
+2. For **Branch, tag, or commit**, use the full commit ID of the catalog you reviewed. A branch can bring in new entries on a daily sync. Authorize a GitHub account with read access.
+3. Check for exactly one expected plugin in the import results. Review eligible roles, installation, authentication and app access. Members connect their own accounts. A sync cannot grant portfolio access.
+
+ChatGPT can label plugins with remote MCP servers **Desktop only**. For a browser, use [ChatGPT web](#chatgpt-web). [Review the workspace setup](https://domains.fun/chatgpt-domain-plugin#workspace) before importing.
+
 ### Codex
 
 **Desktop app** · Open Plugins and choose **Add plugin marketplace**. Use these values once for both plugins.

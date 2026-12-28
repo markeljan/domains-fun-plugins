@@ -1,0 +1,22 @@
+{
+  "name": "domains-fun-team-portfolio",
+  "interface": {
+    "displayName": "domains.fun Portfolio"
+  },
+  "plugins": [
+    {
+      "name": "domains-fun",
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/markeljan/domains-fun-plugins.git",
+        "path": "./plugins/domains-fun-portfolio",
+        "sha": "d835f1592825e5037d93200c5af4c11223cff6cf"
+      }
+    }
+  ]
+}

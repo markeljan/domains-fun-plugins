@@ -8,7 +8,7 @@ Compare offers, check a potential buyer, review renewals and prepare a private l
 
 ## Start with a question in chat
 
-Version 1.2.0 includes two skills that work from what you type. They don’t need portfolio access or live rates. Use fictional details to try them. Anything you paste goes to your chat provider.
+Version 1.2.1 includes two skills that work from what you type. They don’t need portfolio access or live rates. Use fictional details to try them. Anything you paste goes to your chat provider.
 
 **Which offer leaves more?** Use the `domain-offer-check` skill.
 

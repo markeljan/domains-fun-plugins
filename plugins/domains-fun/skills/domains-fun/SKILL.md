@@ -30,7 +30,7 @@ Only use provider accounts the user authorized. With permission to import, read 
 
 ## Valuation and sales
 
-Use `appraise_domain` for one fresh estimate. It can query public DNS. Use `refresh_estimates` to replace saved estimates only when requested. Explain the range in USD, evidence date, comparable sales and uncertainty. Distinguish estimates from asking prices and offers. Use `set_domain_tag` for requested organizing changes.
+Use `appraise_domain` for one fresh estimate. It can query public DNS. Use `refresh_estimates` to replace saved estimates only when requested. For fresh or saved results, check `estimate.model` or `valuation.model` for `range-v2-short`, `range-v2-finance` or `range-v2-keyword`. For those names, explain the need for manual review and report the evidence without quoting a price range or midpoint. Keep those model prices out of estimated totals and price rankings. A missing value is unknown, never zero. Preserve actual offers, asking prices and renewal costs. For other names explain the range in USD, evidence date, comparable sales and uncertainty. Distinguish estimates from asking prices and offers. Use `set_domain_tag` for requested organizing changes.
 
 Use `list_offers` or `get_sales_activity` for current decisions, budget and status. Open, countered, accepted, escrow and sold are different states. An accepted offer is not payment.
 

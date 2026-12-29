@@ -28,7 +28,7 @@ Do not fetch an overview, look up the bid or inspect the account to explain a li
 
 ## Estimate a price
 
-Use saved values for questions about existing estimates. For new price research, `appraise_domain` may send the requested public domain to Google Public DNS. Use only the requested name. Show the USD range and evidence, highlight uncertainty and distinguish reference renewal costs from the registrar’s actual invoice. Only call `refresh_estimates` for explicitly requested replacements of saved prices.
+Use saved values for questions about existing estimates. For new price research, `appraise_domain` may send the requested public domain to Google Public DNS. Use only the requested name. For fresh or saved results, check `estimate.model` or `valuation.model` for `range-v2-short`, `range-v2-finance` or `range-v2-keyword`. For those names, explain the need for manual review and report the evidence without quoting a price range or midpoint. Keep those model prices out of estimated totals and price rankings. A missing value is unknown, never zero. Preserve actual offers, asking prices and renewal costs. For other names show the USD range and evidence, highlight uncertainty and distinguish reference renewal costs from the registrar’s actual invoice. Only call `refresh_estimates` for explicitly requested replacements of saved prices.
 
 ## Save private edits
 

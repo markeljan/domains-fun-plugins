@@ -1,6 +1,6 @@
 {
   "name": "domains-fun",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Check domain renewals, compare estimated values, track offers and organize a private portfolio with domains.fun.",
   "author": {
     "name": "domains.fun",
@@ -99,7 +99,7 @@
         "commerce_description": "This plugin is free and has no commerce, advertising, purchase or payment actions. It organizes private portfolio records and displays offer history. It does not link to a deal or checkout. The separate domains.fun website includes a domain marketplace and optional paid buyer research, both outside this plugin."
       },
       "publication": {
-        "release_notes": "Use focused lookups for renewals, saved estimates and offers. The skill now explains unsupported requests without reading the portfolio and stops if an edit cannot be approved. Tool permissions are unchanged."
+        "release_notes": "Flag very short names and selected commercial terms for manual price review. Explain the evidence and omit unreliable prices from comparisons. Tool permissions are unchanged."
       }
     }
   }

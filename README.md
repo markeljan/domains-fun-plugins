@@ -16,19 +16,19 @@ Setting up a team? [Import a single plugin in ChatGPT](#chatgpt-workspace-admins
 
 ## Pinned Codex install
 
-For a new Codex profile, add the marketplace at [this reviewed commit](https://github.com/markeljan/domains-fun-plugins/tree/59b827f18571f5f0a799c64cb9f0e50d743ce234). The command pins the plugin files. The hosted tools continue to receive updates.
+For a new Codex profile, add the marketplace at [this reviewed commit](https://github.com/markeljan/domains-fun-plugins/tree/e6406e24d04db22a69a71f3cac31e8f90acd7825). The command pins the plugin files. The hosted tools continue to receive updates.
 
 ```sh
-codex plugin marketplace add markeljan/domains-fun-plugins@59b827f18571f5f0a799c64cb9f0e50d743ce234
+codex plugin marketplace add markeljan/domains-fun-plugins@e6406e24d04db22a69a71f3cac31e8f90acd7825
 ```
 
-Choose the plugin you want. **Lookup 1.0.1** can research a public name without signing in.
+Choose the plugin you want. **Lookup 1.0.2** can research a public name without signing in.
 
 ```sh
 codex plugin add domains-fun-lookup@domains-fun-tools
 ```
 
-**Portfolio 1.2.1** uses a separate sign-in for your own portfolio or the eight sample domains. You choose what to share.
+**Portfolio 1.2.2** uses a separate sign-in for your own portfolio or the eight sample domains. You choose what to share.
 
 ```sh
 codex plugin add domains-fun@domains-fun-tools
@@ -266,7 +266,7 @@ The [Claude plugin](https://claude.ai/customize/plugins/id/1c5ec38f-27a8-4c3a-a0
 /plugin install domains-fun --marketplace markeljan/domains-fun-plugins
 ```
 
-In version 1.2.0, try [these two examples](plugins/domains-fun/README.md) before connecting an account. Use `domain-offer-check` to compare net proceeds or `domain-buyer-fit` to weigh a buyer’s use case from the facts you supply. Both work in chat. Your chat provider receives what you type.
+In version 1.2.1, try [these two examples](plugins/domains-fun/README.md) before connecting an account. Use `domain-offer-check` to compare net proceeds or `domain-buyer-fit` to weigh a buyer’s use case from the facts you supply. Both work in chat. Your chat provider receives what you type.
 
 Open `/mcp` to connect a portfolio. The full connector adds three tools for sales activity, private listing drafts and promotion drafts. Its server is `https://domains.fun/mcp`. [Watch the full walkthrough](https://domains.fun/review).
 

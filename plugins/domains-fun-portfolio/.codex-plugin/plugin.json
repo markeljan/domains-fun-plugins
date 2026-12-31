@@ -1,6 +1,6 @@
 {
   "name": "domains-fun",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "Check domain renewals, compare estimated values, track offers and organize a private portfolio with domains.fun.",
   "author": {
     "name": "domains.fun",
@@ -96,10 +96,10 @@
         },
         "demo_recording_url": "https://domains.fun/review/portfolio.mp4",
         "commerce": false,
-        "commerce_description": "This plugin is free and has no commerce, advertising, purchase or payment actions. It organizes private portfolio records and displays offer history. It does not link to a deal or checkout. The separate domains.fun website includes a domain marketplace and optional paid buyer research, both outside this plugin."
+        "commerce_description": "The plugin is free. It organizes private portfolio records and shows offer history. It has no ads, deal links, checkout or payment tools. On the separate domains.fun website, Free and Pro both include buyer reports within weekly and monthly limits. Pro costs $5 USD per month and adds higher limits and portfolio features. Plan changes and the domain marketplace are available only on the website."
       },
       "publication": {
-        "release_notes": "Flag very short names and selected commercial terms for manual price review. Explain the evidence and omit unreliable prices from comparisons. Tool permissions are unchanged."
+        "release_notes": "Clarify that the connector is free and both website plans include buyer reports. The optional web subscription doubles weekly and monthly usage. The ten portfolio tools and their permissions are unchanged."
       }
     }
   }

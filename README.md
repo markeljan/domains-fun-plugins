@@ -16,10 +16,10 @@ Setting up a team? [Import a single plugin in ChatGPT](#chatgpt-workspace-admins
 
 ## Pinned Codex install
 
-For a new Codex profile, add the marketplace at [this reviewed commit](https://github.com/markeljan/domains-fun-plugins/tree/e6406e24d04db22a69a71f3cac31e8f90acd7825). The command pins the plugin files. The hosted tools continue to receive updates.
+For a new Codex profile, add the marketplace at [this reviewed commit](https://github.com/markeljan/domains-fun-plugins/tree/756d23b297d0ffadacfdf0f5d54b97fb4abb71df). The command pins the plugin files. The hosted tools continue to receive updates.
 
 ```sh
-codex plugin marketplace add markeljan/domains-fun-plugins@e6406e24d04db22a69a71f3cac31e8f90acd7825
+codex plugin marketplace add markeljan/domains-fun-plugins@756d23b297d0ffadacfdf0f5d54b97fb4abb71df
 ```
 
 Choose the plugin you want. **Lookup 1.0.2** can research a public name without signing in.
@@ -28,7 +28,7 @@ Choose the plugin you want. **Lookup 1.0.2** can research a public name without 
 codex plugin add domains-fun-lookup@domains-fun-tools
 ```
 
-**Portfolio 1.2.2** uses a separate sign-in for your own portfolio or the eight sample domains. You choose what to share.
+**Portfolio 1.2.3** uses a separate sign-in for your own portfolio or the eight sample domains. You choose what to share.
 
 ```sh
 codex plugin add domains-fun@domains-fun-tools
